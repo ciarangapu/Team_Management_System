@@ -35,7 +35,7 @@
                                                                                 <div class="position-relative d-flex justify-content-center align-items-center">
                                                                                     <!-- Main image, centered -->
                                                                                     <div class="main-image-container mx-auto">
-                                                                                        <img src="{{ asset('assets/front-end/img/gallery/home_hero.png') }}" 
+                                                                                        <img src="{{ asset('assets/front-end/img/gallery/home_hero_old.png') }}" 
                                                                                              alt="home" 
                                                                                              class="img-fluid rounded-4 ">
                                                                                     </div>
@@ -896,7 +896,7 @@
                         </div>
                         <div class="feature-slide-image">
                           <img class="feature-img feature1-main-img"
-                            src="{{ asset('assets/front-end/img/gallery/feature1_main.png') }}"
+                            src="{{ asset('assets/front-end/img/gallery/feature_main.png') }}"
                             alt="Project Management">
 
                             <div class="feature-img-overlay">
@@ -923,7 +923,7 @@
                         </div>
                         <div class="feature-slide-image">
                           <img class="feature-img feature1-main-img"
-                            src="{{ !empty($frontend_general_settings['task_management_image']) ? asset($frontend_general_settings['task_management_image']) : asset('assets/front-end/img/gallery/featureTask.png') }}"
+                            src="{{ !empty($frontend_general_settings['task_management_image']) ? asset($frontend_general_settings['task_management_image']) : asset('assets/front-end/img/gallery/featureTask1.png') }}"
                             alt="Task Management">
                         </div>
 
@@ -946,7 +946,7 @@
                         </div>
                         <div class="feature-slide-image ">
                           <img class="feature-img feature1-main-img"
-                            src="{{ !empty($frontend_general_settings['team_collaboration_image']) ? asset($frontend_general_settings['team_collaboration_image']) : asset('assets/front-end/img/gallery/FeatureTeam.png') }}"
+                            src="{{ !empty($frontend_general_settings['team_collaboration_image']) ? asset($frontend_general_settings['team_collaboration_image']) : asset('assets/front-end/img/gallery/FeatureTeam1.png') }}"
                             alt="Team Collaboration">
                         </div>
                       </div>
