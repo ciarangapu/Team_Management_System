@@ -1923,7 +1923,7 @@ $(document).ready(function () {
     if (
         window.location.href.includes("transactions") ||
         window.location.href.includes("plans") ||
-        window.location.href.includes("customers")
+        window.location.href.includes("admins")
     ) {
         var deleteBtn = $(".delete-selected");
         // Hide the delete button

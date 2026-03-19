@@ -40,7 +40,7 @@ $(document).ready(function () {
                     }
                 },
                 series: [{
-                    name: 'Customers',
+                    name: 'Admins',
                     data: response.customerCounts
                 }],
                 xaxis: {
@@ -48,7 +48,7 @@ $(document).ready(function () {
                 },
                 yaxis: {
                     title: {
-                        text: 'Number of Customers'
+                        text: 'Number of Admins'
                     }
                 },
                 colors: ['#1B1A55'],

@@ -1,6 +1,6 @@
 @extends('layout')
 @section('title')
-    <?= get_label('edit_customers', 'Edit Customers') ?>
+    <?= get_label('edit_admins', 'Edit Admins') ?>
 @endsection
 @section('content')
     <div class="container-fluid">
@@ -15,7 +15,7 @@
                             <a href="{{ route('customers.index') }}">{{ get_label('customers', 'Customers') }}</a>
                         </li>
                         <li class="breadcrumb-item active">
-                            <?= get_label('edit_customers', 'Edit Customers') ?>
+                            <?= get_label('edit_admins', 'Edit Admins') ?>
                         </li>
                     </ol>
                 </nav>
@@ -23,7 +23,7 @@
             <div>
                 <a href="{{ route('customers.index') }}">
                     <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="tooltip" data-bs-placement="left"
-                        data-bs-original-title="<?= get_label('customers', 'Customers') ?>">
+                        data-bs-original-title="<?= get_label('admins', 'Admins') ?>">
                         <i class='bx bx-list-ul'></i>
                     </button>
                 </a>
@@ -35,7 +35,7 @@
                     action="{{ route('customers.update', ['id' => $customer->id]) }}">
                     @csrf
                     <input type="hidden" name="redirect_url" value="{{ route('customers.index') }}">
-                    <h2 class="mb-4">{{ get_label('edit_customer', 'Edit Customer') }}</h2>
+                    <h2 class="mb-4">{{ get_label('edit_admin', 'Edit Admin') }}</h2>
                     <div class="row mt-3">
                         <div class="col-lg-6 mb-3">
                             <label for="first_name" class="form-label"><?= get_label('first_name', 'First Name') ?></label>

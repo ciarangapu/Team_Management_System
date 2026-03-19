@@ -45,7 +45,7 @@
                             <h4 class="text-warning mb-0 ms-1">{{ $thisMonthCustomerCount }}</h4>
                         </div>
                         <p class="mb-2">
-                            {!! get_label('monthly_customer', 'Total Customers <span class="text-muted">(Monthly)</span>') !!}
+                            {!! get_label('monthly_customer', 'Total Admins <span class="text-muted">(Monthly)</span>') !!}
                         </p>
                         <p class="mb-0">
                             <span
@@ -95,9 +95,9 @@
                 <div class="card">
                     <div class="card-header justify-content-start pb-0">
                         <div class="card-title">
-                            <h5 class="m-0 me-2">{{ get_label('total_customers', 'Total Customers') }}</h5>
+                            <h5 class="m-0 me-2">{{ get_label('total_admins', 'Total Admins') }}</h5>
                             <p class="text-muted mb-1">
-                                {{ get_label('total_count_of_customers', 'Total Count of Customers') }}</p>
+                                {{ get_label('total_count_of_customers', 'Total Count of Admins') }}</p>
                             <h3 class="text-primary">{{ $customerCounts }}</h3>
                         </div>
                     </div>
@@ -197,9 +197,9 @@
                 <div class="card">
                     <div class="card-header justify-content-start pb-0">
                         <div class="card-title">
-                            <h5 class="m-0 me-2">{{ get_label('top_customers', 'Top Customers') }}</h5>
+                            <h5 class="m-0 me-2">{{ get_label('top_customers', 'Top Admins') }}</h5>
                             <p class="text-muted mb-0">
-                                {{ get_label('topCustomers', 'Top 5 Customers by Maximum Purchase') }}
+                                {{ get_label('topAdmins', 'Top 5 Admins by Maximum Purchase') }}
                             </p>
                         </div>
                     </div>

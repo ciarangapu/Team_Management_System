@@ -71,7 +71,7 @@ if ($currentRoute) {
                 class="menu-item {{ Request::is($prefix . '/customers') || Request::is($prefix . '/customers/*') ? 'active' : '' }}">
                 <a href="{{ route('customers.index') }}" class="menu-link">
                     <i class="menu-icon tf-icons bx bx-user-circle "></i>
-                    <div><?= get_label('customers', 'Customers') ?></div>
+                    <div><?= get_label('admins', 'Admins') ?></div>
                 </a>
             </li>
 

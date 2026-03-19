@@ -210,7 +210,7 @@ class CustomerController extends Controller
         }
 
         $customer->update();
-        return response()->json(['error' => false, 'message' => 'Customer updated successfully', 'redirect_url' => route('customers.index')]);
+        return response()->json(['error' => false, 'message' => 'Admin updated successfully', 'redirect_url' => route('customers.index')]);
 
 
 

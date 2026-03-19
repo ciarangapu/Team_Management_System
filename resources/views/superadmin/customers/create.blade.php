@@ -1,7 +1,7 @@
 @extends('layout')
 
 @section('title')
-    <?= get_label('create_customer', 'Create Customer') ?>
+    <?= get_label('create_admin', 'Create Admin') ?>
 @endsection
 
 @section('content')
@@ -14,7 +14,7 @@
                             <a href="{{ route('superadmin.panel') }}"><?= get_label('home', 'Home') ?></a>
                         </li>
                         <li class="breadcrumb-item active">
-                            <?= get_label('create_customer', 'Create Customer') ?>
+                            <?= get_label('create_admin', 'Create Admin') ?>
                         </li>
                     </ol>
                 </nav>
@@ -22,7 +22,7 @@
             <div>
                 <a href="{{ route('customers.index') }}">
                     <button type="button" class="btn btn-sm btn-primary" data-bs-toggle="tooltip" data-bs-placement="left"
-                        data-bs-original-title="<?= get_label('customers', 'Customers') ?>">
+                        data-bs-original-title="<?= get_label('admins', 'Admins') ?>">
                         <i class='bx bx-list-ul'></i>
                     </button>
                 </a>
@@ -31,9 +31,9 @@
 
         <div class="card">
             <div class="card-body">
-                <form id="registerCustomerForm" method="POST" action="{{ route('customers.store') }}">
+                <form id="registerAdminForm" method="POST" action="{{ route('customers.store') }}">
                     @csrf
-                    <h2 class="mb-4">{{ get_label('create_customer', 'Create Customer') }}</h2>
+                    <h2 class="mb-4">{{ get_label('create_Admin', 'Create Admin') }}</h2>
                     <div class="row mt-3">
                         <div class="col-lg-6 mb-3">
                             <label for="first_name" class="form-label"><?= get_label('first_name', 'First Name') ?></label> <span class="asterisk">*</span>
@@ -99,8 +99,8 @@
                             </div>
                         </div>
                     </div>
-                    <button type="submit" id="registerCustomer"
-                        class="btn btn-primary"><?= get_label('register_customer', 'Register Customer') ?></button>
+                    <button type="submit" id="registerAdmin"
+                        class="btn btn-primary"><?= get_label('register_admin', 'Register Admin') ?></button>
                 </form>
             </div>
         </div>

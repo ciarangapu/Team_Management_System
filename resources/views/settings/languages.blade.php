@@ -1162,24 +1162,24 @@
                             </div>
 
                             <div class="row">
-                                {!! create_label('create_customer', 'Create Customer', Session::get('locale')) !!}
-                                {!! create_label('customers', 'Customers', Session::get('locale')) !!}
+                                {!! create_label('create_admin', 'Create Admin', Session::get('locale')) !!}
+                                {!! create_label('admins', 'Admins', Session::get('locale')) !!}
                             </div>
                             <div class="row">
-                                {!! create_label('register_customer', 'Register Customer', Session::get('locale')) !!}
+                                {!! create_label('register_admin', 'Register Admin', Session::get('locale')) !!}
                                 {!! create_label('monthly_revenue', 'Total Revenue (Monthly)', Session::get('locale')) !!}
                             </div>
                             <div class="row">
                                 {!! create_label('percentageChange', 'Change from last month', Session::get('locale')) !!}
-                                {!! create_label('monthly_customer', 'Total Customer (Monthly)', Session::get('locale')) !!}
+                                {!! create_label('monthly_admins', 'Total Admins (Monthly)', Session::get('locale')) !!}
                             </div>
                             <div class="row">
                                 {!! create_label('monthly_subscription', 'Active Subscriptions (Monthly)', Session::get('locale')) !!}
                                 {!! create_label('totalPlans', 'Total Plans', Session::get('locale')) !!}
                             </div>
                             <div class="row">
-                                {!! create_label('total_customers', 'Total Customers', Session::get('locale')) !!}
-                                {!! create_label('customer_counts', 'Total Count of Customers', Session::get('locale')) !!}
+                                {!! create_label('total_customers', 'Total Admins', Session::get('locale')) !!}
+                                {!! create_label('customer_counts', 'Total Count of Admins', Session::get('locale')) !!}
                             </div>
                             <div class="row">
                                 {!! create_label('total_revenue', 'Total Revenue', Session::get('locale')) !!}
@@ -1713,7 +1713,7 @@
                                 {!! create_label('paystack_secret_key', 'Paystack Secret Key', Session::get('locale')) !!}
                             </div>
                             <div class="row">
-                                {!! create_label('create_customer', 'Create Customer', Session::get('locale')) !!}
+                                {!! create_label('create_customer', '', Session::get('locale')) !!}
                                 {!! create_label('payment_endpoint_url', 'Payment Endpoint Url', Session::get('locale')) !!}
                             </div>
 
@@ -1847,7 +1847,7 @@
     ) !!}
                                 {!! create_label(
         'our_values_Desc4',
-        'Customer Focus: We are dedicated to providing exceptional customer support and ensuring our
+        'Admin Focus: We are dedicated to providing exceptional customer support and ensuring our
                                         users have the tools they need to succeed.',
 
         Session::get('locale'),
@@ -2217,7 +2217,7 @@
         'choosing_right_project_management_system_answer',
         'When selecting a project management system, consider factors such as your team "\"s size
                                         and requirements, the complexity of your projects, ease of use, scalability, customization
-                                        options, pricing, customer support, and compatibility with existing tools and workflows.
+                                        options, pricing, admins support, and compatibility with existing tools and workflows.
                                         It\'s also helpful to try out different systems through free trials or demos to evaluate
                                         their suitability for your needs.',
 

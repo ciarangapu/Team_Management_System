@@ -1,7 +1,7 @@
 @extends('layout')
 
 @section('title')
-    <?= get_label('customers', 'Customers') ?>
+    <?= get_label('admins', 'Admins') ?>
 @endsection
 
 @section('content')
@@ -15,7 +15,7 @@
                         </li>
 
                         <li class="breadcrumb-item active">
-                            <?= get_label('customers', 'Customers') ?>
+                            <?= get_label('admins', 'Admins') ?>
                         </li>
 
                     </ol>
@@ -25,7 +25,7 @@
             <div>
                 <a href="{{ route('customers.create') }}"><button type="button" class="btn btn-sm btn-primary"
                         data-bs-toggle="tooltip" data-bs-placement="left"
-                        data-bs-original-title=" <?= get_label('create_customer', 'Create Customer') ?>"><i
+                        data-bs-original-title=" <?= get_label('create_admin', 'Create Admin') ?>"><i
                             class="bx bx-plus"></i></button></a>
 
             </div>
@@ -33,8 +33,8 @@
         @if (is_countable($customers) && count($customers) > 0)
             <div class="card">
                 <div class="card-header  d-flex justify-content-between align-items-center">
-                    <h4 class="card-title mb-0">{{ get_label('customers', 'Customers') }}</h4>
-                    <input type="hidden" id="data_type" value="customers">
+                    <h4 class="card-title mb-0">{{ get_label('admins', 'Admins') }}</h4>
+                    <input type="hidden" id="data_type" value="admins">
                 </div>
                 <div class="card-body">
                     <div class="table-responsive text-nowrap">
@@ -67,7 +67,7 @@
             </div>
         @else
             <?php
-            $type = 'Customers'; ?>
+            $type = 'Admins'; ?>
             <x-empty-state-card :type="$type" />
         @endif
 

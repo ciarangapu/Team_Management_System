@@ -80,7 +80,7 @@
                                     placeholder ="<?= get_label('confirm_password', 'Confirm Password') ?>"
                                     name="password_confirmation" required>
                             </div>
-                            <button type="button" id="registerCustomer"
+                            <button type="button" id="registerAdmin"
                                 class="btn btn-primary"><?= get_label('register', 'Register ') ?></button>
                         </div>
                     </form>

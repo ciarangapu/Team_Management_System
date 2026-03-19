@@ -127,7 +127,7 @@ $(document).ready(function () {
 //     });
 // });
 $(document).ready(function () {
-    $("#registerCustomer").on("click", function (e) {
+    $("#registerAdmin").on("click", function (e) {
         e.preventDefault(); // Prevent the default form submission
 
         var $submitBtn = $(this); // Cache the submit button reference

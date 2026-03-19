@@ -195,7 +195,7 @@
 
                                         <div class="row mt-3">
                                             <div class="col-lg-12">
-                                                <button type="submit" id="registerCustomer"
+                                                <button type="submit" id="registerAdmin"
                                                     class="btn btn-primary w-100"><?= get_label('register', 'Register ') ?></button>
                                             </div>
                                         </div>

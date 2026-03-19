@@ -113,7 +113,7 @@ $(document).ready(function () {
             data: $(this).serialize(), // Serialize form data
             success: function (response) {
                 // Handle success response
-                toastr.success('Customer registered successfully');
+                toastr.success('Admin registered successfully');
                 setTimeout(function () {
                     window.location = response.redirect_url; // Redirect if needed
                 }, 2000);
